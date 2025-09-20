@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ACM Cyber Session - Demo</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="terminal-header">
+        <span class="terminal-title">ACCESS_PROTOCOL_V1.0</span>
+        <div class="terminal-buttons">
+            <span class="terminal-button close"></span>
+            <span class="terminal-button minimize"></span>
+            <span class="terminal-button maximize"></span>
+        </div>
+    </div>
+    <div class="terminal-content">
+        <pre class="ascii-art">
+ _   _   _   _   _   _   _   _  
+ / \ / \ / \ / \ / \ / \ / \ / \  
+( A | C | M | C | Y | B | E | R )  
+ \_/ \_/ \_/ \_/ \_/ \_/ \_/ \_/  
+
+        </pre>
+        <p class="prompt">> Initializing secure shell...</p>
+        <p class="prompt">> Awaiting authentication credentials...</p>
+        <h1><span class="blink">[ACCESS DENIED]</span></h1>
+        <p class="sub-heading">Authentication required to proceed with system access.</p>
+        <p class="error-message" id="errorMessage">>>> ERROR: Invalid_Credentials. Attempt_re-entry.</p>
+        <form onsubmit="return validatePassword()">
+            <div class="form-group">
+                <label for="password" class="sr-only">Password:</label>
+                <!-- [*_*_*_*_*_*_*] ^_^ -- pass: acmisbest [*_*_*_*_*_*_*] -->
+                <span class="input-prefix">> ENTER_PASSCODE: </span><input type="password" id="password" name="password" placeholder="***********" class="terminal-input">
+            </div>
+            <input type="submit" value="[INITIATE_AUTH]" class="terminal-button-submit">
+        </form>
+        <p class="footer-text">> Connection secured. Monitoring for intrusion attempts...</p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
